@@ -1,12 +1,12 @@
 {
-  "ollama/ollama": "v0.40.21",
-  "vllm-project/vllm": "v0.34.0",
-  "pipecat-ai/pipecat": "v1.17.0",
-  "langchain-ai/langgraph": "1.2.25",
+  "ollama/ollama": "v0.40.22",
+  "vllm-project/vllm": "v0.35.0",
+  "pipecat-ai/pipecat": "v1.18.0",
+  "langchain-ai/langgraph": "cli==0.5.1",
   "qdrant/qdrant": "v1.20.3",
-  "home-assistant/core": "2026.12.0",
-  "portainer/portainer": "2.45.4",
+  "home-assistant/core": "2026.12.2",
+  "portainer/portainer": "2.45.5",
   "docker/compose": "v5.8.1",
-  "nginx/nginx": "release-1.31.10",
+  "nginx/nginx": "release-1.31.11",
   "immich-app/immich": "v3.4.2"
 }
